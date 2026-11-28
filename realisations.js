@@ -215,12 +215,12 @@ const REALISATIONS = [
   {
     id: "application-bureau-csharp",
     categorie: "bloc1",
-    statut: "upcoming",
+    statut: "progress",
     titre: "Application de bureau en C#",
     date: "Nov. – déc. 2026",
     // Textes écrits par Dante
     accroche: "Reprendre une application qui existe déjà pour la corriger et l’améliorer.",
-    description: "Je vais revoir les bases de la programmation et apprendre à déboguer, à créer une interface graphique et à gérer les événements. Ensuite, je passerai à la programmation objet, avec une revue de code sur GitHub.",
+    description: "J’ai revu les bases de la programmation en C#, appris à déboguer et réalisé une revue de code sur une application existante, avec un rapport, des corrections et une Pull Request sur GitHub. Il me reste à créer une interface graphique, à gérer les événements, puis à passer à la programmation objet.",
     technologies: ["C#", "Visual Studio", "GitHub"],
     galerie: [],
     liens: [],

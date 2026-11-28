@@ -675,7 +675,9 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
     // --- Projet « À venir » : accroche et description (pas encore de description détaillée) ---
-    if (aVenir) {
+    // Même chose pour un projet « En cours » dont la description détaillée n'est pas encore écrite
+    const enCoursSansDetail = projet.statut === "progress" && !estRedige(projet.descriptionDetaillee, null);
+    if (aVenir || enCoursSansDetail) {
       const resume = creer("div", "detail__planned");
       ajouterResume(resume, projet);
       detailRoot.appendChild(resume);
